@@ -1,54 +1,65 @@
 # Maths for AI/ML
 
-A beginner-friendly machine learning and AI study repository focused on easy understanding, practical examples, and interview preparation.
+A friendly, beginner-first guide for the math that makes AI and machine learning easier to understand.
 
-## Maths quick navigation
+## Start here
 
-- [Home](./README.md)
-- [Maths for AI/ML](./math-for-ml.md)
-- [Maths Interactive Learning](./interactive-math-learning.md)
-- [Maths Python Practice](./math_practice.py)
-- [Maths AI/ML Interview Prep](./ai-ml-interview-prep.md)
+This repo is built for beginners who want clear math ideas, simple examples, and practical steps.
 
-## What is included
+Use this order:
 
-- [Maths for AI/ML](./math-for-ml.md) — beginner-friendly explanation of the math behind AI and ML
-- [Maths Interactive Learning](./interactive-math-learning.md) — step-by-step guide with exercises and quick checks
-- [Maths Python Practice](./math_practice.py) — small Python examples for mean, variance, dot product, probability, MSE, and optimization
-- [Maths AI/ML Interview Prep](./ai-ml-interview-prep.md) — clear, simple interview explanations for core ML math concepts
+1. Read the core math ideas in [math-for-ml.md](./math-for-ml.md)
+2. Practice the concepts in [interactive-math-learning.md](./interactive-math-learning.md)
+3. Run the example code in [math_practice.py](./math_practice.py)
+4. Review short interview-style answers in [ai-ml-interview-prep.md](./ai-ml-interview-prep.md)
 
-## Learning path
+## What you will learn
 
-1. Start with the maths basics in [math-for-ml.md](./math-for-ml.md)
-2. Use the interactive guide in [interactive-math-learning.md](./interactive-math-learning.md)
-3. Practice Python examples in [math_practice.py](./math_practice.py)
-4. Prepare for interviews with clear concept explanations in [ai-ml-interview-prep.md](./ai-ml-interview-prep.md)
+- how data is represented with vectors and matrices
+- how averages, spread, and probability describe real data
+- how derivatives and gradients help models learn
+- how optimization makes predictions better
+- how all of this connects to real AI systems
 
-## Why this repository
+## Files in this repo
 
-This project is designed for people who want to learn AI/ML from the basics without feeling overwhelmed. It focuses on simple explanations, real-world examples, and practical exercises instead of only theory.
+- [math-for-ml.md](./math-for-ml.md) — simple explanations of essential ML math topics
+- [interactive-math-learning.md](./interactive-math-learning.md) — a friendly, step-by-step learning path with questions and examples
+- [math_practice.py](./math_practice.py) — beginner Python code for key math ideas used in ML
+- [ai-ml-interview-prep.md](./ai-ml-interview-prep.md) — short, clear answers for ML math interview questions
 
-## Best way to learn these concepts
+## Why this repo helps
 
-The best learning flow is:
+Most learning materials either skip the meaning or give too much formula detail too soon. This repo keeps the focus on:
 
-1. Learn the intuition first
-2. See one simple worked example
-3. Connect it to a real AI/ML problem
-4. Practice with Python
-5. Explain it in your own words
+- plain-English ideas
+- one small example per concept
+- real-world AI connections
+- easy practice steps
 
-This makes abstract math easier to remember and much easier to use in interviews.
+That makes math easier to read and easier to remember.
 
-## Suggested next step
+## Quick how to use it
 
-Open [math-for-ml.md](./math-for-ml.md), then continue with [interactive-math-learning.md](./interactive-math-learning.md) and run the examples in [math_practice.py](./math_practice.py).
+1. Read one concept at a time.
+2. Try the small example.
+3. Think about a real AI product that uses it.
+4. Run the Python practice code.
+5. Say the idea back in your own words.
+
+## Recommended flow
+
+1. `math-for-ml.md` — understand the ideas
+2. `interactive-math-learning.md` — practice and answer quick questions
+3. `math_practice.py` — see the math in code
+4. `ai-ml-interview-prep.md` — polish simple explanations for interviews
 
 ---
 
-## Study flow
+## Fast guide
 
-- [README.md](./README.md) → project overview
-- [math-for-ml.md](./math-for-ml.md) → concept explanations and formulas
-- [interactive-math-learning.md](./interactive-math-learning.md) → quick learning path and mini quiz
-- [math_practice.py](./math_practice.py) → Python examples to practice the math
+- `README.md` → overview and learning path
+- `math-for-ml.md` → concept explanations and easy examples
+- `interactive-math-learning.md` → guided practice and quick checks
+- `math_practice.py` → code examples you can run
+- `ai-ml-interview-prep.md` → interview-ready concept summaries
