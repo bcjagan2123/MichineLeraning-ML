@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ML Introduction</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+<nav class="site-nav">
+  <a href="./index.html">Home</a>
+  <a href="./math-for-ml.html">Maths for ML</a>
+  <a href="./interactive-math-learning.html">Interactive</a>
+  <a href="./ai-ml-interview-prep.html">Interview Prep</a>
+  <a href="./ml-introduction.html">ML Intro</a>
+</nav>
+
+<div class="container">
+  <main id="content" class="handwritten"></main>
+</div>
+
+<script type="text/markdown" id="md">
+# Machine Learning — Introduction
+
+Machine learning (ML) is a field of computer science that gives systems the ability to learn from data and make predictions or decisions without being explicitly programmed. ML models find patterns in data and generalize to new, unseen examples.
+
+## Common Types
+
+- **Supervised learning**: Learn a mapping from inputs to outputs using labeled data (e.g., classification, regression).
+- **Unsupervised learning**: Discover structure in unlabeled data (e.g., clustering, dimensionality reduction).
+- **Reinforcement learning**: Train agents to make sequential decisions by maximizing cumulative reward.
+
+## Typical Workflow
+
+1. Collect and clean data
+2. Engineer features and split into train/validation/test
+3. Choose a model and loss function
+4. Train, tune hyperparameters, evaluate
+5. Deploy and monitor
+
+## Key Terms
+
+- **Dataset**: A collection of examples used for training or evaluating models.
+- **Feature**: An individual measurable property or attribute of an example.
+- **Label / Target**: The ground-truth output the model should predict.
+- **Model**: A parameterized function that maps inputs to predictions.
+- **Training**: The process of optimizing model parameters on data.
+- **Validation set**: Data used to tune hyperparameters and prevent overfitting.
+- **Test set**: Held-out data used for final evaluation.
+- **Overfitting**: When a model learns noise and performs poorly on new data.
+- **Underfitting**: When a model is too simple to capture underlying patterns.
+- **Generalization**: A model's performance on unseen data.
+- **Cross-validation**: Technique to estimate model performance by splitting data multiple ways.
+- **Hyperparameter**: A configuration parameter set before training (e.g., learning rate).
+- **Loss function**: A metric the training process minimizes to improve predictions.
+- **Optimizer**: Algorithm that updates model parameters (e.g., gradient descent, Adam).
+- **Epoch / Batch**: An epoch is one pass through the training data; batches are subsets used per update.
+- **Regularization**: Methods (L1/L2, dropout) to reduce overfitting.
+- **Feature engineering**: Creating or transforming features to improve model performance.
+- **Dimensionality reduction**: Techniques (PCA, t-SNE) to reduce feature count while preserving information.
+- **Ensemble**: Combining multiple models to improve robustness and accuracy.
+- **Precision / Recall / F1**: Metrics for classification performance (trade-offs between false positives/negatives).
+- **ROC AUC**: Area under the ROC curve; measures ranking quality of predictions.
+
+---
+
+This file provides a concise welcome to ML and a compact glossary of key terms to reference while studying or building models.
+</script>
+
+<script>
+  document.getElementById('content').innerHTML = marked.parse(document.getElementById('md').textContent);
+</script>
+</body>
+</html>

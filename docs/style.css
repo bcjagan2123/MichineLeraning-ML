@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+
+body {
+  background: #f6f6f6;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: #111;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.handwritten {
+  font-family: 'Indie Flower', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, cursive;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #000;
+  background-color: #ffffff;
+  max-width: 900px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.handwritten h1, .handwritten h2 { margin-top: 0.6em; }
+.handwritten hr { border: none; border-top: 1px dashed #ccc; margin: 1.25rem 0; }
+
+nav.site-nav {
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+  padding: 0.5rem 1rem;
+}
+
+nav.site-nav a { color: #333; text-decoration: none; margin-right: 1rem; }
+nav.site-nav a:hover { text-decoration: underline; }

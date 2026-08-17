@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI/ML Interview Prep</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+<nav class="site-nav">
+  <a href="./index.html">Home</a>
+  <a href="./math-for-ml.html">Maths for ML</a>
+  <a href="./interactive-math-learning.html">Interactive</a>
+  <a href="./ai-ml-interview-prep.html">Interview Prep</a>
+  <a href="./ml-introduction.html">ML Intro</a>
+</nav>
+
+<div class="container">
+  <main id="content" class="handwritten"></main>
+</div>
+
+<script type="text/markdown" id="md">
+# Maths AI/ML Interview Prep
+
+## Maths navigation
+
+- [Home](./README.md)
+- [Maths for AI/ML](./math-for-ml.md)
+- [Maths Interactive Learning](./interactive-math-learning.md)
+- [Maths Python Practice](./math_practice.py)
+
+This file helps you answer interview questions clearly using simple ideas and real examples.
+
+---
+
+## How to answer questions clearly
+
+A strong interview answer has three parts:
+
+1. Say what the concept means in simple words
+2. Explain why it matters in ML
+3. Give one short example or use case
+
+Example:
+- What is variance?
+- Variance measures how spread out the data is.
+- In ML, it helps us see if the data is noisy or stable.
+- Example: product sales that jump all over are high variance, while steady sales are low variance.
+
+---
+
+## Key concepts
+
+### Linear algebra
+- What it is: math for vectors and matrices
+- Why it matters: ML data is often stored as vectors and tables
+- Interview answer: "Linear algebra helps us represent and process data efficiently. Most ML models use vectors and matrices to compute predictions."
+- Example: `user = [25, 50000, 7]` can be a vector of user features
+
+### Statistics
+- What it is: math to summarize data
+- Why it matters: it shows data center, spread, and outliers
+- Interview answer: "Statistics helps us understand if data is stable or noisy, which affects how well a model can learn."
+- Example: mean = average, variance = spread around the average
+
+---
+
+(Truncated for brevity; full content mirrors the repository markdown)
+</script>
+
+<script>
+  document.getElementById('content').innerHTML = marked.parse(document.getElementById('md').textContent);
+</script>
+</body>
+</html>
