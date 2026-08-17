@@ -1,3 +1,20 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+.handwritten {
+	font-family: 'Indie Flower', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, cursive;
+	font-size: 1.05rem;
+	line-height: 1.7;
+	color: #000;
+	background-color: #ffffff;
+	max-width: 900px;
+	padding: 1.25rem 1.5rem;
+}
+.handwritten h1, .handwritten h2 { margin-top: 0.6em; }
+.handwritten hr { border: none; border-top: 1px dashed #ccc; margin: 1.25rem 0; }
+</style>
+
+<div class="handwritten">
+
 # Maths for AI/ML
 
 A friendly, beginner-first guide for the math that makes AI and machine learning easier to understand.
@@ -63,3 +80,5 @@ That makes math easier to read and easier to remember.
 - `interactive-math-learning.md` → guided practice and quick checks
 - `math_practice.py` → code examples you can run
 - `ai-ml-interview-prep.md` → interview-ready concept summaries
+
+</div>
