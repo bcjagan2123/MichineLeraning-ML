@@ -329,3 +329,14 @@ If you need a one-line response in an interview, say:
 - Why is overfitting a problem?
 
 If you can answer these clearly, you are already on a strong path.
+
+---
+
+## Next Step
+
+You have completed the interview-focused revision for this learning path.
+
+Where to go next:
+- Return to [README.md](./README.md) for the full roadmap
+- Review [ml-introduction.md](./ml-introduction.md) for conceptual refresh
+- Revisit [math-for-ml.md](./math-for-ml.md) whenever you need the formulas explained again

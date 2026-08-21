@@ -83,3 +83,11 @@ This repository is a beginner-friendly learning path for core machine learning a
 ## Goal
 
 The goal of this repo is to make AI and ML learning easier by combining conceptual understanding, practical examples, and revision-friendly notes in one place.
+
+---
+
+## Next Step
+
+Start here: [ml-introduction.md](./ml-introduction.md)
+
+Then continue to: [math-for-ml.md](./math-for-ml.md) → [interactive-math-learning.md](./interactive-math-learning.md) → [math_practice.py](./math_practice.py) → [ai-ml-interview-prep.md](./ai-ml-interview-prep.md)

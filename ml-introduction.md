@@ -679,5 +679,15 @@ Work through a single numeric example step by step. Once you understand one conf
 - Precision, Recall, and F1 are essential for classification evaluation
 - The business problem decides which metric is most important
 
+---
+
+## Next Step
+
+You have finished the ML introduction and classification basics.
+
+Next: go to [math-for-ml.md](./math-for-ml.md) to understand the math behind ML models.
+
+After that, continue with [interactive-math-learning.md](./interactive-math-learning.md) for guided practice and [math_practice.py](./math_practice.py) for examples.
+
 This is the core idea behind classification and project identification in machine learning.
 

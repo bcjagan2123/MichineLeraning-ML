@@ -243,3 +243,14 @@ This is the easiest and strongest learning method.
 - Review [ai-ml-interview-prep.md](./ai-ml-interview-prep.md)
 
 The goal is not to memorize everything. The goal is to understand the idea and remember how it works in practice.
+
+---
+
+## Next Step
+
+You have finished this topic.
+
+Where to go next:
+- [math_practice.py](./math_practice.py) for Python examples
+- [ai-ml-interview-prep.md](./ai-ml-interview-prep.md) for interview-style revision
+- [README.md](./README.md) to review the full learning flow again

@@ -316,3 +316,13 @@ This is the fastest and most reliable way to build ML intuition.
 - Use [ai-ml-interview-prep.md](./ai-ml-interview-prep.md) for revision and interview practice
 
 The best learning path is simple: understand the concept, practice it, and explain it clearly.
+
+---
+
+## Next Step
+
+You have completed the core math ideas used in ML.
+
+Next: go to [interactive-math-learning.md](./interactive-math-learning.md) for guided practice.
+
+Then try the examples in [math_practice.py](./math_practice.py) and revise with [ai-ml-interview-prep.md](./ai-ml-interview-prep.md).
