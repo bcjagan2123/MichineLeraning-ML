@@ -1,65 +1,85 @@
-# Maths for AI/ML
+# Machine Learning and Mathematics Learning Notes
 
-A friendly, beginner-first guide for the math that makes AI and machine learning easier to understand.
+This repository is a beginner-friendly learning path for core machine learning and mathematics topics. It is designed to help you understand the ideas clearly, practice with examples, and prepare for interviews.
 
-## Start here
+## Contents
 
-This repo is built for beginners who want clear math ideas, simple examples, and practical steps.
-
-Use this order:
-
-1. Read the core math ideas in [math-for-ml.md](./math-for-ml.md)
-2. Practice the concepts in [interactive-math-learning.md](./interactive-math-learning.md)
-3. Run the example code in [math_practice.py](./math_practice.py)
-4. Review short interview-style answers in [ai-ml-interview-prep.md](./ai-ml-interview-prep.md)
-
-## What you will learn
-
-- how data is represented with vectors and matrices
-- how averages, spread, and probability describe real data
-- how derivatives and gradients help models learn
-- how optimization makes predictions better
-- how all of this connects to real AI systems
-
-## Files in this repo
-
-- [math-for-ml.md](./math-for-ml.md) — simple explanations of essential ML math topics
-- [interactive-math-learning.md](./interactive-math-learning.md) — a friendly, step-by-step learning path with questions and examples
-- [math_practice.py](./math_practice.py) — beginner Python code for key math ideas used in ML
-- [ai-ml-interview-prep.md](./ai-ml-interview-prep.md) — short, clear answers for ML math interview questions
-
-## Why this repo helps
-
-Most learning materials either skip the meaning or give too much formula detail too soon. This repo keeps the focus on:
-
-- plain-English ideas
-- one small example per concept
-- real-world AI connections
-- easy practice steps
-
-That makes math easier to read and easier to remember.
-
-## Quick how to use it
-
-1. Read one concept at a time.
-2. Try the small example.
-3. Think about a real AI product that uses it.
-4. Run the Python practice code.
-5. Say the idea back in your own words.
-
-## Recommended flow
-
-1. `math-for-ml.md` — understand the ideas
-2. `interactive-math-learning.md` — practice and answer quick questions
-3. `math_practice.py` — see the math in code
-4. `ai-ml-interview-prep.md` — polish simple explanations for interviews
+1. [ml-introduction.md](./ml-introduction.md) — ML basics, project identification, and classification concepts
+2. [math-for-ml.md](./math-for-ml.md) — essential mathematics used in machine learning
+3. [interactive-math-learning.md](./interactive-math-learning.md) — guided practice with examples and learning prompts
+4. [ai-ml-interview-prep.md](./ai-ml-interview-prep.md) — short, interview-ready answers for common ML questions
+5. [math_practice.py](./math_practice.py) — Python examples for practicing key ML math ideas
 
 ---
 
-## Fast guide
+## Recommended Learning Flow
 
-- `README.md` → overview and learning path
-- `math-for-ml.md` → concept explanations and easy examples
-- `interactive-math-learning.md` → guided practice and quick checks
-- `math_practice.py` → code examples you can run
-- `ai-ml-interview-prep.md` → interview-ready concept summaries
+### Beginner Path
+1. Start with [ml-introduction.md](./ml-introduction.md)
+   - Understand what ML is
+   - Learn how to identify ML project types
+   - Study classification basics and metrics
+
+2. Move to [math-for-ml.md](./math-for-ml.md)
+   - Learn the math behind ML models
+   - Understand vectors, matrices, probability, and optimization
+
+3. Practice with [interactive-math-learning.md](./interactive-math-learning.md)
+   - Solve examples and think through concepts step by step
+
+4. Use [math_practice.py](./math_practice.py)
+   - Run Python implementations of the math ideas you learn
+
+5. Revise with [ai-ml-interview-prep.md](./ai-ml-interview-prep.md)
+   - Prepare short explanations for interviews or quick revision
+
+---
+
+## What You Will Learn
+
+- how machine learning problems are identified
+- how classification and regression differ
+- how ML models learn from data
+- the math behind vectors, matrices, probability, and optimization
+- how to think about ML problems in simple business terms
+- how to explain ML concepts clearly in interviews
+
+---
+
+## File Overview
+
+### Core learning notes
+- [ml-introduction.md](./ml-introduction.md) — introduction to ML, project identification, and classification concepts
+- [math-for-ml.md](./math-for-ml.md) — beginner-friendly explanation of ML math topics
+- [interactive-math-learning.md](./interactive-math-learning.md) — active learning notes with examples and questions
+
+### Practice and revision
+- [math_practice.py](./math_practice.py) — Python examples for core math and ML concepts
+- [ai-ml-interview-prep.md](./ai-ml-interview-prep.md) — concise interview answers and revision points
+
+---
+
+## How to Use This Repository
+
+1. Read one topic at a time.
+2. Try the example or exercise in the related markdown file.
+3. Run the Python practice file for numerical understanding.
+4. Explain the concept in your own words.
+5. Review the interview notes before speaking about the topic.
+
+---
+
+## Quick Guide
+
+- README → overview and learning roadmap
+- ml-introduction.md → ML fundamentals and classification basics
+- math-for-ml.md → mathematical foundations
+- interactive-math-learning.md → guided practice and understanding
+- math_practice.py → Python examples
+- ai-ml-interview-prep.md → short interview-style revision notes
+
+---
+
+## Goal
+
+The goal of this repo is to make AI and ML learning easier by combining conceptual understanding, practical examples, and revision-friendly notes in one place.
