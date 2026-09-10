@@ -2,6 +2,40 @@
 
 This repository is a beginner-friendly learning path for core machine learning and mathematics topics. It is designed to help you understand the ideas clearly, practice with examples, and prepare for interviews.
 
+## Easy Reading Order
+
+If you are new to ML, follow this order:
+
+1. Start with ML basics
+   - what ML is
+   - supervised vs unsupervised learning
+   - train/test split
+   - scikit-learn workflow
+
+2. Learn the main ML problem types
+   - regression
+   - classification
+   - clustering
+   - business problem identification
+
+3. Study the math behind ML
+   - vectors and matrices
+   - statistics
+   - probability
+   - calculus
+   - optimization
+
+4. Practice with examples
+   - small coding exercises
+   - simple intuition-based explanations
+
+5. Revise with interview questions
+   - short answers
+   - real-world examples
+   - metrics and concept explanations
+
+---
+
 ## Contents
 
 1. [ml-introduction.md](./ml-introduction.md) — ML basics, project identification, and classification concepts

@@ -1,5 +1,17 @@
 # Maths Interactive Learning for AI/ML
 
+## Best Way to Read This File
+
+Use this learning order:
+1. Start with linear algebra
+2. Move to statistics
+3. Then probability
+4. Then calculus
+5. Then optimization
+6. Finish with decision boundaries and mini practice
+
+This order is easier because each topic supports the next one.
+
 ## Maths navigation
 
 - [Home](./README.md)

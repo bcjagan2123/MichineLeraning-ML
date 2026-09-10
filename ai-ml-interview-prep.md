@@ -1,5 +1,18 @@
 # AI/ML Interview Prep
 
+## Quick Revision Order
+
+For interview reading, follow this order:
+1. What is machine learning?
+2. Supervised vs. unsupervised learning
+3. Regression vs. classification
+4. Features and labels
+5. Overfitting and underfitting
+6. Accuracy, precision, recall, F1 score
+7. Confusion matrix and business metrics
+
+This keeps the answers short, clear, and easy to remember.
+
 ## Maths navigation
 
 - [Home](./README.md)

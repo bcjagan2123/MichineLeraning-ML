@@ -1,5 +1,16 @@
 # Maths for AI/ML
 
+## Easy Reading Flow
+
+Read this file in this sequence:
+1. Data as vectors and matrices
+2. Statistics and data spread
+3. Probability and uncertainty
+4. Calculus and change
+5. Optimization and model learning
+
+This sequence matches how ML actually works: first understand the data, then understand uncertainty, then improve the model.
+
 ## Maths navigation
 
 - [Home](./README.md)

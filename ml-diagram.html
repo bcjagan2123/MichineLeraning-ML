@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Learning Taxonomy Diagram</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            padding: 40px;
+            max-width: 1200px;
+            width: 100%;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        .diagram {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            overflow-x: auto;
+        }
+        .mermaid {
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Machine Learning Taxonomy</h1>
+        <div class="diagram">
+            <div class="mermaid">
+                graph TD
+                    ML["🤖 Machine Learning"]
+                    
+                    ML --> SL["Supervised Learning"]
+                    ML --> UL["Unsupervised Learning"]
+                    
+                    SL --> REG["Regression<br/>(Predict Numerical Values)"]
+                    SL --> CLASS["Classification<br/>(Predict Categories)"]
+                    
+                    REG --> LR["Linear Regression"]
+                    REG --> RIDGE["Ridge Regression"]
+                    REG --> LASSO["Lasso Regression"]
+                    
+                    CLASS --> KNN["K-Nearest Neighbors<br/>KNN"]
+                    CLASS --> NB["Naive Bayes"]
+                    CLASS --> LOGREG["Logistic Regression"]
+                    CLASS --> RF["Random Forest"]
+                    CLASS --> BOOST["Boosting Models"]
+                    
+                    UL --> CLUST["Clustering"]
+                    UL --> DR["Dimensionality Reduction"]
+                    
+                    CLUST --> KM["K-Means"]
+                    CLUST --> HC["Hierarchical Clustering"]
+                    
+                    DR --> PCA["Principal Component<br/>Analysis"]
+                    DR --> TSNE["t-SNE"]
+                    
+                    style ML fill:#667eea,stroke:#333,stroke-width:3px,color:#fff
+                    style SL fill:#764ba2,stroke:#333,stroke-width:2px,color:#fff
+                    style UL fill:#764ba2,stroke:#333,stroke-width:2px,color:#fff
+                    style REG fill:#f093fb,stroke:#333,stroke-width:2px,color:#fff
+                    style CLASS fill:#f093fb,stroke:#333,stroke-width:2px,color:#fff
+                    style CLUST fill:#4facfe,stroke:#333,stroke-width:2px,color:#fff
+                    style DR fill:#4facfe,stroke:#333,stroke-width:2px,color:#fff
+                    style LR fill:#87ceeb,stroke:#333,stroke-width:1px
+                    style RIDGE fill:#87ceeb,stroke:#333,stroke-width:1px
+                    style LASSO fill:#87ceeb,stroke:#333,stroke-width:1px
+                    style KNN fill:#98d8c8,stroke:#333,stroke-width:1px
+                    style NB fill:#98d8c8,stroke:#333,stroke-width:1px
+                    style LOGREG fill:#98d8c8,stroke:#333,stroke-width:1px
+                    style RF fill:#98d8c8,stroke:#333,stroke-width:1px
+                    style BOOST fill:#98d8c8,stroke:#333,stroke-width:1px
+                    style KM fill:#f7dc6f,stroke:#333,stroke-width:1px
+                    style HC fill:#f7dc6f,stroke:#333,stroke-width:1px
+                    style PCA fill:#f7dc6f,stroke:#333,stroke-width:1px
+                    style TSNE fill:#f7dc6f,stroke:#333,stroke-width:1px
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        mermaid.initialize({ startOnLoad: true, theme: 'default' });
+    </script>
+</body>
+</html>
